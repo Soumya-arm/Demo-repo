@@ -1,0 +1,22 @@
+Dependencies for Project 'Blinky', Target 'STM32F103 Simulator': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARM_Compiler_5.06u7
+F (startup_stm32f10x_md.s)(0x559D0F32)(--cpu Cortex-M3 --pd "__EVAL SETA 1" -g --apcs=interwork --pd "__MICROLIB SETA 1"-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\RV31\INC-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x--pd "__UVISION_VERSION SETA 543"--list .\lst\startup_stm32f10x_md.lst --xref -o .\obj\startup_stm32f10x_md.o --depend .\obj\startup_stm32f10x_md.d)
+F (system_stm32f10x.c)(0x559D0F32)(--c99 -c --cpu Cortex-M3 -D__EVAL -D__MICROLIB -g -O0 --apcs=interwork -IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\RV31\INC-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x-D__UVISION_VERSION="543" -DSTM32F10X_MD-o .\obj\system_stm32f10x.o --omf_browse .\obj\system_stm32f10x.crf --depend .\obj\system_stm32f10x.d)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x\stm32f10x.h)(0x559D0418)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include\core_cm3.h)(0x559D0EC2)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8E5FEA)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include\core_cmInstr.h)(0x559D0EC2)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include\core_cmFunc.h)(0x559D0EC2)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x\system_stm32f10x.h)(0x559D0418)
+F (Retarget.c)(0x559D0F32)(--c99 -c --cpu Cortex-M3 -D__EVAL -D__MICROLIB -g -O0 --apcs=interwork -IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\RV31\INC-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x-D__UVISION_VERSION="543" -DSTM32F10X_MD-o .\obj\retarget.o --omf_browse .\obj\retarget.crf --depend .\obj\retarget.d)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\include\rt_misc.h)(0x5E8E5FEA)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8E5FEA)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8E5FEA)
+F (Blinky.c)(0x559D0F32)(--c99 -c --cpu Cortex-M3 -D__EVAL -D__MICROLIB -g -O0 --apcs=interwork -IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\RV31\INC-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include-IC:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x-D__UVISION_VERSION="543" -DSTM32F10X_MD-o .\obj\blinky.o --omf_browse .\obj\blinky.crf --depend .\obj\blinky.d)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x\stm32f10x.h)(0x559D0418)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include\core_cm3.h)(0x559D0EC2)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8E5FEA)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include\core_cmInstr.h)(0x559D0EC2)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\CMSIS\Include\core_cmFunc.h)(0x559D0EC2)
+I (C:\Users\Soumya\AppData\Local\Keil_v5\ARM\INC\ST\STM32F10x\system_stm32f10x.h)(0x559D0418)
+F (Abstract.txt)(0x559D0F32)()
