@@ -41,7 +41,7 @@ int main (void) {
       wait ();                               /* call wait function            */
       GPIOB->BRR = i;                        /* Turn LED off                  */
     }
-    for (i = 1<<16; i > 1<<8; i >>=1 ) {     /* Blink LED 7,6,5,4,3,2,1       */
+    for (i = 1<<15; i > 1<<8; i >>=1 ) {     /* Blink LED 7,6,5,4,3,2,1       */
       GPIOB->BSRR = i;                       /* Turn LED on                   */
       wait ();                               /* call wait function            */
       GPIOB->BRR = i;                        /* Turn LED off                  */
